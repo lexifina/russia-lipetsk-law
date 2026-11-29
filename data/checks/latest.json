@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:24:25Z",
+ "generated": "2026-11-29T06:17:55Z",
  "latest": {
   "pravo-lipetsk|russia/lipetsk/acts": {
    "attempt": 1,
@@ -13,33 +13,25 @@
    },
    "census": {
     "checked": 1690,
-    "current": 1687,
+    "current": 1690,
     "gone": 0,
-    "held": 1687,
-    "newest_in_repo": "2026-11-24",
-    "pending": 3,
-    "repo": 1687,
+    "held": 1690,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 1690,
     "source_in_scope": 1690
    },
-   "check_id": "ru-pravo-lipetsk-20261128T054346Z",
-   "commits": {
-    "count": 2,
-    "from": "db668890bacddeb1617bfa9cbcf37ec5550a09ed",
-    "to": "51625e3b167772df800fdf4a01cdceebe0fd23b7"
-   },
+   "check_id": "ru-pravo-lipetsk-20261129T053834Z",
+   "commits": null,
    "corpus": "russia/lipetsk/acts",
    "error": null,
-   "finished": "2026-11-28T05:44:38Z",
+   "finished": "2026-11-29T05:39:28Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region48: 1690 law-type documents listed (every page read); 1687 held here; 3 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region48: 1690 law-type documents listed (every page read); 1690 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "4800202611270009",
-     "4800202611270010",
-     "4800202611270011"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -47,30 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "4800202611270009",
-     "4800202611270010",
-     "4800202611270011"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1690 law-type documents in block region48; newest published 2026-11-27",
    "source": "pravo-lipetsk",
-   "started": "2026-11-28T05:43:46Z",
+   "started": "2026-11-29T05:38:34Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
