@@ -1,6 +1,6 @@
 # Lipetsk Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 24 versions, from 2026-02-04 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region48>
+Законы 2026 · 25 versions, from 2026-02-04 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region48>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -34,7 +34,18 @@
 | Закон № 34-ОЗ | [34-oz.md](34-oz.md) | 1 | 2026-11-27 |
 | Закон № 35-ОЗ | [35-oz.md](35-oz.md) | 1 | 2026-11-27 |
 | Закон № 36-ОЗ | [36-oz.md](36-oz.md) | 1 | 2026-11-27 |
+| Закон № 37-ОЗ | [37-oz.md](37-oz.md) | 1 | 2026-12-03 |
+| Закон № 38-ОЗ | [38-oz.md](38-oz.md) | 1 | 2026-12-03 |
+| Закон № 39-ОЗ | [39-oz.md](39-oz.md) | 1 | 2026-12-03 |
 | Закон № 4-ОЗ | [4-oz.md](4-oz.md) | 1 | 2026-10-22 |
+| Закон № 40-ОЗ | [40-oz.md](40-oz.md) | 1 | 2026-12-03 |
+| Закон № 42-ОЗ | [42-oz.md](42-oz.md) | 1 | 2026-12-03 |
+| Закон № 43-ОЗ | [43-oz.md](43-oz.md) | 1 | 2026-12-03 |
+| Закон № 44-ОЗ | [44-oz.md](44-oz.md) | 1 | 2026-12-03 |
+| Закон № 45-ОЗ | [45-oz.md](45-oz.md) | 1 | 2026-12-03 |
+| Закон № 46-ОЗ | [46-oz.md](46-oz.md) | 1 | 2026-12-03 |
+| Закон № 47-ОЗ | [47-oz.md](47-oz.md) | 1 | 2026-12-03 |
+| Закон № 48-ОЗ | [48-oz.md](48-oz.md) | 1 | 2026-12-03 |
 | Закон № 5-ОЗ | [5-oz.md](5-oz.md) | 1 | 2026-11-13 |
 | Закон № 6-ОЗ | [6-oz.md](6-oz.md) | 1 | 2026-11-10 |
 | Закон № 7-ОЗ | [7-oz.md](7-oz.md) | 1 | 2026-11-17 |
