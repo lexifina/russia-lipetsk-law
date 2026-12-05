@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:15:54Z",
+ "generated": "2026-12-05T06:34:11Z",
  "latest": {
   "pravo-lipetsk|russia/lipetsk/acts": {
    "attempt": 1,
@@ -12,41 +12,31 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1701,
-    "current": 1690,
+    "checked": 1702,
+    "current": 1701,
     "gone": 0,
-    "held": 1690,
-    "newest_in_repo": "2026-11-27",
-    "pending": 11,
-    "repo": 1690,
-    "source_in_scope": 1701
+    "held": 1701,
+    "newest_in_repo": "2026-12-03",
+    "pending": 1,
+    "repo": 1701,
+    "source_in_scope": 1702
    },
-   "check_id": "ru-pravo-lipetsk-20261204T053828Z",
+   "check_id": "ru-pravo-lipetsk-20261205T055413Z",
    "commits": {
     "count": 2,
-    "from": "24dcd94453d3213755eb4e68996c506578b2dd84",
-    "to": "d1dac2c53eca065ed3632d9bae6dcf5764b76d1e"
+    "from": "d794d920ca5b65ab2090a40bf9225be5f49c4716",
+    "to": "689a82d376c0e141913e3a0393e5e90d6b1f3018"
    },
    "corpus": "russia/lipetsk/acts",
    "error": null,
-   "finished": "2026-12-04T05:39:34Z",
+   "finished": "2026-12-05T05:55:37Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region48: 1701 law-type documents listed (every page read); 1690 held here; 11 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "note": "publication.pravo.gov.ru, block region48: 1702 law-type documents listed (every page read); 1701 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
    "outcome": "changed",
    "published": {
     "added": [
-     "4800202612030003",
-     "4800202612030004",
-     "4800202612030005",
-     "4800202612030006",
-     "4800202612030007",
-     "4800202612030009",
-     "4800202612030010",
-     "4800202612030011",
-     "4800202612030012",
-     "4800202612030013",
-     "4800202612030014"
+     "4800202612040001"
     ],
     "changed": [],
     "removed": []
@@ -56,24 +46,14 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "4800202612030003",
-     "4800202612030004",
-     "4800202612030005",
-     "4800202612030006",
-     "4800202612030007",
-     "4800202612030009",
-     "4800202612030010",
-     "4800202612030011",
-     "4800202612030012",
-     "4800202612030013",
-     "4800202612030014"
+     "4800202612040001"
     ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1701 law-type documents in block region48; newest published 2026-12-03",
+   "snapshot": "1702 law-type documents in block region48; newest published 2026-12-04",
    "source": "pravo-lipetsk",
-   "started": "2026-12-04T05:38:28Z",
+   "started": "2026-12-05T05:54:13Z",
    "unexplained": 0,
    "update": {
     "append": {
@@ -85,7 +65,7 @@
      "new_acts": []
     },
     "parts": [
-     "95-watch-20261204-001.json"
+     "95-watch-20261205-001.json"
     ]
    },
    "verify": {
@@ -95,7 +75,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 315,
+    "versions_checked": 316,
     "versions_differ": 0
    }
   }
