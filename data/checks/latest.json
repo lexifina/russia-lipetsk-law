@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:34:11Z",
+ "generated": "2026-12-06T06:21:58Z",
  "latest": {
   "pravo-lipetsk|russia/lipetsk/acts": {
    "attempt": 1,
@@ -13,31 +13,25 @@
    },
    "census": {
     "checked": 1702,
-    "current": 1701,
+    "current": 1702,
     "gone": 0,
-    "held": 1701,
-    "newest_in_repo": "2026-12-03",
-    "pending": 1,
-    "repo": 1701,
+    "held": 1702,
+    "newest_in_repo": "2026-12-04",
+    "pending": 0,
+    "repo": 1702,
     "source_in_scope": 1702
    },
-   "check_id": "ru-pravo-lipetsk-20261205T055413Z",
-   "commits": {
-    "count": 2,
-    "from": "d794d920ca5b65ab2090a40bf9225be5f49c4716",
-    "to": "689a82d376c0e141913e3a0393e5e90d6b1f3018"
-   },
+   "check_id": "ru-pravo-lipetsk-20261206T054940Z",
+   "commits": null,
    "corpus": "russia/lipetsk/acts",
    "error": null,
-   "finished": "2026-12-05T05:55:37Z",
+   "finished": "2026-12-06T05:50:21Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region48: 1702 law-type documents listed (every page read); 1701 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region48: 1702 law-type documents listed (every page read); 1702 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "4800202612040001"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -45,28 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "4800202612040001"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1702 law-type documents in block region48; newest published 2026-12-04",
    "source": "pravo-lipetsk",
-   "started": "2026-12-05T05:54:13Z",
+   "started": "2026-12-06T05:49:40Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261205-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
