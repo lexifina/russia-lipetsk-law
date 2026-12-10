@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:10:44Z",
+ "generated": "2026-12-10T01:06:33Z",
  "latest": {
   "pravo-lipetsk|russia/lipetsk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1702,
     "source_in_scope": 1702
    },
-   "check_id": "ru-pravo-lipetsk-20261209T153627Z",
+   "check_id": "ru-pravo-lipetsk-20261210T002712Z",
    "commits": null,
    "corpus": "russia/lipetsk/acts",
    "error": null,
-   "finished": "2026-12-09T15:37:09Z",
+   "finished": "2026-12-10T00:27:54Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region48: 1702 law-type documents listed (every page read); 1702 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1702 law-type documents in block region48; newest published 2026-12-04",
    "source": "pravo-lipetsk",
-   "started": "2026-12-09T15:36:27Z",
+   "started": "2026-12-10T00:27:12Z",
    "unexplained": 0,
    "update": {
     "parts": []
