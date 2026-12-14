@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T15:09:12Z",
+ "generated": "2026-12-14T15:10:24Z",
  "latest": {
   "pravo-lipetsk|russia/lipetsk/acts": {
-   "attempt": 5,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-lipetsk-20261213T150509Z",
+   "check_id": "ru-pravo-lipetsk-20261214T150550Z",
    "commits": null,
    "corpus": "russia/lipetsk/acts",
    "error": "RuntimeError: russia-lipetsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-13T15:05:11Z",
+   "finished": "2026-12-14T15:05:52Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-lipetsk",
-   "started": "2026-12-13T15:05:09Z",
+   "started": "2026-12-14T15:05:50Z",
    "unexplained": 0,
    "verify": null
   }
