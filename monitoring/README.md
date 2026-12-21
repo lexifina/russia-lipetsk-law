@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lipetsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-20 16:49 UTC, Lipetsk Oblast: Official Internet Portal of Legal Information (region48): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-21 15:05 UTC, Lipetsk Oblast: Official Internet Portal of Legal Information (region48): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:05](checks/2026-12.md#ru-pravo-lipetsk-20261221t150513z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 14:05](checks/2026-12.md#ru-pravo-lipetsk-20261221t140518z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 13:05](checks/2026-12.md#ru-pravo-lipetsk-20261221t130513z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 12:05](checks/2026-12.md#ru-pravo-lipetsk-20261221t120515z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 11:05](checks/2026-12.md#ru-pravo-lipetsk-20261221t110513z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 10:05](checks/2026-12.md#ru-pravo-lipetsk-20261221t100513z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 09:05](checks/2026-12.md#ru-pravo-lipetsk-20261221t090520z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 08:05](checks/2026-12.md#ru-pravo-lipetsk-20261221t080517z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 05:11](checks/2026-12.md#ru-pravo-lipetsk-20261221t051121z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 16:49](checks/2026-12.md#ru-pravo-lipetsk-20261220t164931z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 12:16](checks/2026-12.md#ru-pravo-lipetsk-20261220t121620z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 09:04](checks/2026-12.md#ru-pravo-lipetsk-20261220t090453z) | pravo-lipetsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
